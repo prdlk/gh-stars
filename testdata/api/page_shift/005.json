@@ -1,0 +1,29 @@
+{
+  "request": {
+    "method": "POST",
+    "path": "/graphql",
+    "operation": "StarredState"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "X-RateLimit-Remaining": "4990",
+      "X-RateLimit-Reset": "1796515200"
+    },
+    "body": {
+      "data": {
+        "rateLimit": {
+          "cost": 1,
+          "remaining": 4990,
+          "resetAt": "2026-12-05T23:00:00Z"
+        },
+        "nodes": [
+          {
+            "id": "R_kgDOFIXT005",
+            "viewerHasStarred": true
+          }
+        ]
+      }
+    }
+  }
+}

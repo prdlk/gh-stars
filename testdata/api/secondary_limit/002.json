@@ -1,0 +1,17 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/user/starred?direction=desc&page=1&per_page=100&sort=created"
+  },
+  "response": {
+    "status": 403,
+    "headers": {
+      "X-RateLimit-Remaining": "4990",
+      "X-RateLimit-Reset": "1796515200",
+      "Retry-After": "1"
+    },
+    "body": {
+      "message": "You have exceeded a secondary rate limit."
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "request": {
+    "method": "POST",
+    "path": "/graphql",
+    "operation": "Hydrate"
+  },
+  "response": {
+    "status": 502,
+    "headers": {
+      "X-RateLimit-Remaining": "4990",
+      "X-RateLimit-Reset": "1796515200"
+    },
+    "body": {
+      "message": "Bad Gateway"
+    }
+  }
+}

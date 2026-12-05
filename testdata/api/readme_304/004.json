@@ -1,0 +1,15 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/repos/octo/dots/readme"
+  },
+  "response": {
+    "status": 304,
+    "headers": {
+      "X-RateLimit-Remaining": "4990",
+      "X-RateLimit-Reset": "1796515200",
+      "ETag": "\"etag-dots-1\""
+    },
+    "text": ""
+  }
+}

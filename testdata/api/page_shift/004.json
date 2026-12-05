@@ -1,0 +1,16 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/repos/octo/dots/readme"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "X-RateLimit-Remaining": "4990",
+      "X-RateLimit-Reset": "1796515200",
+      "ETag": "\"etag-dots-1\"",
+      "Content-Type": "application/vnd.github.raw; charset=utf-8"
+    },
+    "text": "# dots\n\nMy dotfiles. zanzibarquux shell config for zsh.\n"
+  }
+}

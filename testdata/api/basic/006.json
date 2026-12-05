@@ -1,0 +1,37 @@
+{
+  "request": {
+    "method": "POST",
+    "path": "/graphql",
+    "operation": "Repo",
+    "variables": {
+      "owner": "no",
+      "name": "such"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "X-RateLimit-Remaining": "4990",
+      "X-RateLimit-Reset": "1796515200"
+    },
+    "body": {
+      "data": {
+        "rateLimit": {
+          "cost": 1,
+          "remaining": 4990,
+          "resetAt": "2026-12-05T23:00:00Z"
+        },
+        "repository": null
+      },
+      "errors": [
+        {
+          "type": "NOT_FOUND",
+          "path": [
+            "repository"
+          ],
+          "message": "Could not resolve to a Repository with the name 'no/such'."
+        }
+      ]
+    }
+  }
+}

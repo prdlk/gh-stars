@@ -1,0 +1,95 @@
+{
+  "request": {
+    "method": "POST",
+    "path": "/graphql",
+    "operation": "Repo",
+    "variables": {
+      "owner": "not",
+      "name": "starred"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "X-RateLimit-Remaining": "4990",
+      "X-RateLimit-Reset": "1796515200"
+    },
+    "body": {
+      "data": {
+        "rateLimit": {
+          "cost": 1,
+          "remaining": 4990,
+          "resetAt": "2026-12-05T23:00:00Z"
+        },
+        "repository": {
+          "id": "R_kgDOFIXT099",
+          "nameWithOwner": "not/starred",
+          "viewerHasStarred": false,
+          "pushedAt": "2026-12-01T00:00:00Z",
+          "primaryLanguage": {
+            "name": "C"
+          },
+          "languages": {
+            "edges": [
+              {
+                "size": 90000,
+                "node": {
+                  "name": "C"
+                }
+              },
+              {
+                "size": 10000,
+                "node": {
+                  "name": "Shell"
+                }
+              }
+            ]
+          },
+          "latestRelease": null,
+          "defaultBranchRef": {
+            "name": "main",
+            "target": {
+              "committedDate": "2026-12-01T00:00:00Z"
+            }
+          },
+          "r1": {
+            "oid": "b9e7f1ca233d610950893a0e4693ac66a7fd067e",
+            "byteSize": 46,
+            "isBinary": false,
+            "isTruncated": false,
+            "text": "# not starred\n\nThis one is not in your stars.\n"
+          },
+          "r2": null,
+          "r3": null,
+          "r4": null,
+          "databaseId": 1099,
+          "name": "starred",
+          "owner": {
+            "login": "not"
+          },
+          "url": "https://github.com/not/starred",
+          "description": "A repository nobody starred",
+          "homepageUrl": null,
+          "stargazerCount": 5,
+          "forkCount": 0,
+          "isArchived": false,
+          "isFork": false,
+          "isPrivate": false,
+          "createdAt": "2020-01-01T00:00:00Z",
+          "repositoryTopics": {
+            "nodes": [
+              {
+                "topic": {
+                  "name": "kernel"
+                }
+              }
+            ]
+          },
+          "licenseInfo": {
+            "spdxId": "MIT"
+          }
+        }
+      }
+    }
+  }
+}

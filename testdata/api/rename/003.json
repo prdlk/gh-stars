@@ -1,0 +1,310 @@
+{
+  "request": {
+    "method": "POST",
+    "path": "/graphql",
+    "operation": "Hydrate"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "X-RateLimit-Remaining": "4990",
+      "X-RateLimit-Reset": "1796515200"
+    },
+    "body": {
+      "data": {
+        "rateLimit": {
+          "cost": 1,
+          "remaining": 4990,
+          "resetAt": "2026-12-05T23:00:00Z"
+        },
+        "nodes": [
+          {
+            "id": "R_kgDOFIXT001",
+            "nameWithOwner": "wasmerio/wasmer-runtime",
+            "viewerHasStarred": true,
+            "pushedAt": "2026-12-03T10:00:00Z",
+            "primaryLanguage": {
+              "name": "Rust"
+            },
+            "languages": {
+              "edges": [
+                {
+                  "size": 90000,
+                  "node": {
+                    "name": "Rust"
+                  }
+                },
+                {
+                  "size": 10000,
+                  "node": {
+                    "name": "Shell"
+                  }
+                }
+              ]
+            },
+            "latestRelease": {
+              "tagName": "v1.1.0",
+              "publishedAt": "2026-11-20T00:00:00Z"
+            },
+            "defaultBranchRef": {
+              "name": "main",
+              "target": {
+                "committedDate": "2026-12-03T10:00:00Z"
+              }
+            },
+            "r1": {
+              "oid": "407bb3c92b9d70e16b88c37f8d9676638b233f9d",
+              "byteSize": 226,
+              "isBinary": false,
+              "isTruncated": false,
+              "text": "# Wasmer\n\n[![badge](https://img.shields.io/x.svg)](https://x)\n\nWasmer is a fast and secure WebAssembly runtime that enables lightweight containers.\n\n## Install\n\n```sh\ncurl https://get.wasmer.io -sSfL | sh\n```\n\n## License\n\nMIT\n"
+            },
+            "r2": null,
+            "r3": null,
+            "r4": null
+          },
+          {
+            "id": "R_kgDOFIXT002",
+            "nameWithOwner": "cli/cli",
+            "viewerHasStarred": true,
+            "pushedAt": "2026-12-04T10:00:00Z",
+            "primaryLanguage": {
+              "name": "Go"
+            },
+            "languages": {
+              "edges": [
+                {
+                  "size": 90000,
+                  "node": {
+                    "name": "Go"
+                  }
+                },
+                {
+                  "size": 10000,
+                  "node": {
+                    "name": "Shell"
+                  }
+                }
+              ]
+            },
+            "latestRelease": {
+              "tagName": "v1.2.0",
+              "publishedAt": "2026-11-20T00:00:00Z"
+            },
+            "defaultBranchRef": {
+              "name": "main",
+              "target": {
+                "committedDate": "2026-12-04T10:00:00Z"
+              }
+            },
+            "r1": {
+              "oid": "00cfab08190798991362924b8c8a35a8eebeea6a",
+              "byteSize": 126,
+              "isBinary": false,
+              "isTruncated": false,
+              "text": "# GitHub CLI\n\n`gh` is GitHub on the command line. It brings pull requests, issues, and other GitHub concepts to the terminal.\n"
+            },
+            "r2": null,
+            "r3": null,
+            "r4": null
+          },
+          {
+            "id": "R_kgDOFIXT003",
+            "nameWithOwner": "charmbracelet/bubbletea",
+            "viewerHasStarred": true,
+            "pushedAt": "2026-11-28T10:00:00Z",
+            "primaryLanguage": {
+              "name": "Go"
+            },
+            "languages": {
+              "edges": [
+                {
+                  "size": 90000,
+                  "node": {
+                    "name": "Go"
+                  }
+                },
+                {
+                  "size": 10000,
+                  "node": {
+                    "name": "Shell"
+                  }
+                }
+              ]
+            },
+            "latestRelease": {
+              "tagName": "v1.3.0",
+              "publishedAt": "2026-11-20T00:00:00Z"
+            },
+            "defaultBranchRef": {
+              "name": "main",
+              "target": {
+                "committedDate": "2026-11-28T10:00:00Z"
+              }
+            },
+            "r1": {
+              "oid": "bda192cd8d6eaf5623c3065a991ea1fcf014aec4",
+              "byteSize": 121,
+              "isBinary": false,
+              "isTruncated": false,
+              "text": "# Bubble Tea\n\nThe fun, functional and stateful way to build terminal apps. A Go framework based on The Elm Architecture.\n"
+            },
+            "r2": null,
+            "r3": null,
+            "r4": null
+          },
+          {
+            "id": "R_kgDOFIXT004",
+            "nameWithOwner": "sindresorhus/awesome",
+            "viewerHasStarred": true,
+            "pushedAt": "2026-10-01T10:00:00Z",
+            "primaryLanguage": null,
+            "languages": {
+              "edges": []
+            },
+            "latestRelease": {
+              "tagName": "v1.4.0",
+              "publishedAt": "2026-11-20T00:00:00Z"
+            },
+            "defaultBranchRef": {
+              "name": "main",
+              "target": {
+                "committedDate": "2026-10-01T10:00:00Z"
+              }
+            },
+            "r1": {
+              "oid": "40c6765a52b88ea72f482dbee581f492d618e507",
+              "byteSize": 67,
+              "isBinary": false,
+              "isTruncated": false,
+              "text": "# Awesome\n\nA curated list of awesome lists. Contributions welcome.\n"
+            },
+            "r2": null,
+            "r3": null,
+            "r4": null
+          },
+          {
+            "id": "R_kgDOFIXT005",
+            "nameWithOwner": "kubernetes/kubernetes",
+            "viewerHasStarred": true,
+            "pushedAt": "2026-12-04T11:00:00Z",
+            "primaryLanguage": {
+              "name": "Go"
+            },
+            "languages": {
+              "edges": [
+                {
+                  "size": 90000,
+                  "node": {
+                    "name": "Go"
+                  }
+                },
+                {
+                  "size": 10000,
+                  "node": {
+                    "name": "Shell"
+                  }
+                }
+              ]
+            },
+            "latestRelease": null,
+            "defaultBranchRef": {
+              "name": "main",
+              "target": {
+                "committedDate": "2026-12-04T11:00:00Z"
+              }
+            },
+            "r1": {
+              "oid": "c66c70ccc1bb5c572d6fe847730118cea8b34ec6",
+              "byteSize": 160,
+              "isBinary": false,
+              "isTruncated": false,
+              "text": "# Kubernetes\n\nKubernetes is an open source system for managing containerized applications across multiple hosts.\nHelm chart support and infrastructure as code.\n"
+            },
+            "r2": null,
+            "r3": null,
+            "r4": null
+          },
+          {
+            "id": "R_kgDOFIXT006",
+            "nameWithOwner": "psf/requests",
+            "viewerHasStarred": true,
+            "pushedAt": "2025-01-15T10:00:00Z",
+            "primaryLanguage": {
+              "name": "Python"
+            },
+            "languages": {
+              "edges": [
+                {
+                  "size": 90000,
+                  "node": {
+                    "name": "Python"
+                  }
+                },
+                {
+                  "size": 10000,
+                  "node": {
+                    "name": "Shell"
+                  }
+                }
+              ]
+            },
+            "latestRelease": null,
+            "defaultBranchRef": {
+              "name": "main",
+              "target": {
+                "committedDate": "2025-01-15T10:00:00Z"
+              }
+            },
+            "r1": null,
+            "r2": null,
+            "r3": {
+              "oid": "c8c33c905f63a257354ef85edfa2d55355ec7532",
+              "byteSize": 128,
+              "isBinary": false,
+              "isTruncated": false,
+              "text": "Requests: HTTP for Humans\n=========================\n\nRequests is a simple, yet elegant, HTTP library.\n\n    pip install requests\n"
+            },
+            "r4": null
+          },
+          {
+            "id": "R_kgDOFIXT007",
+            "nameWithOwner": "octo/dots",
+            "viewerHasStarred": true,
+            "pushedAt": "2023-01-01T10:00:00Z",
+            "primaryLanguage": {
+              "name": "Shell"
+            },
+            "languages": {
+              "edges": [
+                {
+                  "size": 90000,
+                  "node": {
+                    "name": "Shell"
+                  }
+                },
+                {
+                  "size": 10000,
+                  "node": {
+                    "name": "Shell"
+                  }
+                }
+              ]
+            },
+            "latestRelease": null,
+            "defaultBranchRef": {
+              "name": "main",
+              "target": {
+                "committedDate": "2023-01-01T10:00:00Z"
+              }
+            },
+            "r1": null,
+            "r2": null,
+            "r3": null,
+            "r4": null
+          }
+        ]
+      }
+    }
+  }
+}
