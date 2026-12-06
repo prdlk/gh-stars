@@ -1,0 +1,16 @@
+[Unit]
+Description=Syncs GitHub stars into the local gh-stars database
+ConditionFileIsExecutable=/home/u/.local/share/gh/extensions/gh-stars/gh-stars
+
+[Service]
+Type=simple
+ExecStart=/home/u/.local/share/gh/extensions/gh-stars/gh-stars "sync" "--service=run" "--time=12h0m0s" "--classify=claude"
+Restart=on-failure
+RestartSec=300
+Environment=GH_PATH=/usr/bin/gh
+Environment="GH_STARS_DIR=/home/u/my stars"
+Environment=PATH=/usr/bin:/home/u/.local/bin:/usr/local/bin:/bin
+Environment=XDG_CONFIG_HOME=/home/u/.config
+
+[Install]
+WantedBy=default.target

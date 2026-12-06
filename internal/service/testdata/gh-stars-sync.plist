@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Label</key>
+	<string>gh-stars-sync</string>
+	<key>ProgramArguments</key>
+	<array>
+		<string>/Users/u/.local/share/gh/extensions/gh-stars/gh-stars</string>
+		<string>sync</string>
+		<string>--service=run</string>
+		<string>--time=12h0m0s</string>
+		<string>--classify=regex</string>
+	</array>
+	<key>EnvironmentVariables</key>
+	<dict>
+		<key>GH_PATH</key>
+		<string>/opt/homebrew/bin/gh</string>
+		<key>GH_STARS_DIR</key>
+		<string>/Users/u/a&amp;b</string>
+		<key>PATH</key>
+		<string>/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin</string>
+	</dict>
+	<key>RunAtLoad</key>
+	<true/>
+	<key>KeepAlive</key>
+	<true/>
+	<key>StandardOutPath</key>
+	<string>/Users/u/Library/Application Support/gh-stars/logs/gh-stars-sync.out.log</string>
+	<key>StandardErrorPath</key>
+	<string>/Users/u/Library/Application Support/gh-stars/logs/gh-stars-sync.err.log</string>
+</dict>
+</plist>
