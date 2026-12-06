@@ -1,0 +1,1 @@
+{"schema_version":1,"facets":{"language":[{"value":"Go","count":3},{"value":"Python","count":1},{"value":"Rust","count":1}],"license":[{"value":"MIT","count":3},{"value":"Apache-2.0","count":2},{"value":"CC0-1.0","count":1}],"topic":[{"value":"terminal","count":2},{"value":"awesome","count":1},{"value":"cli","count":1}]}}

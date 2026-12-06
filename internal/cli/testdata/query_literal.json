@@ -1,0 +1,1 @@
+{"schema_version":1,"query_mode":"literal","query_error":"SQL logic error: fts5: syntax error near \"/\" (1)","total":1,"count":1,"offset":0,"items":[{"name_with_owner":"cli/cli"}]}

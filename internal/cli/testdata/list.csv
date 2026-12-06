@@ -1,0 +1,8 @@
+name_with_owner,stargazer_count,primary_language,topics,primary_category,primary_domain,starred_at,license_spdx,categories,domains
+wasmerio/wasmer,19012,Rust,wasm;runtime;webassembly,,programming-languages,2026-11-30T09:00:00Z,MIT,,programming-languages
+cli/cli,41000,Go,cli;github;terminal,cli-tool,terminal,2026-11-20T09:00:00Z,MIT,cli-tool,terminal;developer-tools
+charmbracelet/bubbletea,30000,Go,tui;terminal;elm-architecture,cli-tool,terminal,2026-11-10T09:00:00Z,MIT,cli-tool,terminal
+sindresorhus/awesome,330000,,awesome;lists;resources,awesome-list,,2026-10-01T09:00:00Z,CC0-1.0,awesome-list,
+kubernetes/kubernetes,112000,Go,kubernetes;containers;orchestration,,devops,2026-09-01T09:00:00Z,Apache-2.0,,devops
+psf/requests,52000,Python,http;python;requests,library,web-backend,2026-08-01T09:00:00Z,Apache-2.0,library,web-backend
+octo/dots,3,Shell,dotfiles,dotfiles,,2026-07-01T09:00:00Z,,dotfiles,

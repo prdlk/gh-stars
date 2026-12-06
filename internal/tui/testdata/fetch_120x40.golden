@@ -1,0 +1,40 @@
+ wasmerio/wasmer                                                                                                 q quit
+┌ Repository ──────────────────────┐┌ README.md ───────────────────────────────────────────────────────────────── 100% ┐
+│ ★ 19,012    forks 812            ││ # Wasmer                                                                         │
+│ https://github.com/wasmerio/was… ││                                                                                  │
+│ The leading WebAssembly runtime  ││ Wasmer is a fast and secure WebAssembly runtime that enables lightweight contain │
+│ supporting WASI and Emscripten   ││ ers.                                                                             │
+│ Website   wasmer.io              ││                                                                                  │
+│ License   MIT                    ││ ## Install                                                                       │
+│ Languages Rust 95% · C 4% · Mak… ││                                                                                  │
+│ Topics    wasm, runtime, webass… ││     curl https://get.wasmer.io -sSfL | sh                                        │
+│ Commit    2026-12-03 (active)    ││                                                                                  │
+│ Release   v6.1.0 · 2026-11-20    ││ [31mno escape[0m                                                                 │
+│ Category  cli-tool               ││ line two                                                                         │
+│ Domains   programming-languages… ││                                                                                  │
+│ Starred   2026-11-30             ││                                                                                  │
+│                                  ││                                                                                  │
+│                                  ││                                                                                  │
+│                                  ││                                                                                  │
+│                                  ││                                                                                  │
+│                                  ││                                                                                  │
+│                                  ││                                                                                  │
+│                                  ││                                                                                  │
+│                                  ││                                                                                  │
+│                                  ││                                                                                  │
+│                                  ││                                                                                  │
+│                                  ││                                                                                  │
+│                                  ││                                                                                  │
+│                                  ││                                                                                  │
+│                                  ││                                                                                  │
+│                                  ││                                                                                  │
+│                                  ││                                                                                  │
+│                                  ││                                                                                  │
+│                                  ││                                                                                  │
+│                                  ││                                                                                  │
+│                                  ││                                                                                  │
+│                                  ││                                                                                  │
+│                                  ││                                                                                  │
+│                                  ││                                                                                  │
+└──────────────────────────────────┘└──────────────────────────────────────────────────────────────────────────────────┘
+ ↑↓ scroll · pgup/pgdn page · g/G top/end · q quit

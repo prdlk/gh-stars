@@ -1,0 +1,3 @@
+cli/cli
+charmbracelet/bubbletea
+kubernetes/kubernetes

@@ -1,0 +1,24 @@
+ wasmerio/wasmer                                                         q quit
+┌ Repository ──────────────────────────────────────────────────────────────────┐
+│ ★ 19,012    forks 812                                                        │
+│ https://github.com/wasmerio/wasmer                                           │
+│ The leading WebAssembly runtime supporting WASI and Emscripten               │
+│ Website   wasmer.io                                                          │
+│ License   MIT                                                                │
+│ Languages Rust 95% · C 4% · Makefile <1%                                     │
+│ Topics    wasm, runtime, webassembly                                         │
+│ Commit    2026-12-03 (active)                                                │
+└──────────────────────────────────────────────────────────────────────────────┘
+┌ README.md ─────────────────────────────────────────────────────────────── 0% ┐
+│ # Wasmer                                                                     │
+│                                                                              │
+│ Wasmer is a fast and secure WebAssembly runtime that enables lightweight con │
+│ tainers.                                                                     │
+│                                                                              │
+│ ## Install                                                                   │
+│                                                                              │
+│     curl https://get.wasmer.io -sSfL | sh                                    │
+│                                                                              │
+│ [31mno escape[0m                                                             │
+└──────────────────────────────────────────────────────────────────────────────┘
+ ↑↓ scroll · pgup/pgdn page · g/G top/end · q quit
