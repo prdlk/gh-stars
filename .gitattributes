@@ -1,0 +1,3 @@
+* text=auto eol=lf
+# RFC 4180 output is CRLF by design; keep the golden byte-exact.
+*.csv -text
