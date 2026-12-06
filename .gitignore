@@ -34,3 +34,4 @@ go.work.sum
 # Built extension binary
 /gh-stars
 /dist/
+/gh-stars-*.tar.gz
